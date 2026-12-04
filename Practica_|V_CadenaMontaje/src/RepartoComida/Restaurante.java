@@ -150,8 +150,8 @@ public class Restaurante {
         System.out.println("Total colocados: " + totalColocados
                 + " | Total repartidos: " + totalRepartidos);
     }
-    
     }
+    
 }
 
 /*
